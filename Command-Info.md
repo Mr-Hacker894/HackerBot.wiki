@@ -20,6 +20,14 @@
 
 -hackertest  |  _Use experimental commands that hint to future features._  
 
+-onlinebot online | _Change the bot status to online_  
+
+-idlebot idle | _Change the bot status to idle_  
+
+-dndbot dnd | _Change the bot status to Do Not Disturb_
+
+-invisbot invisible | _Change the bot status to offline/invisible_
+
 -bigorder  |  _Have Big Smoke get a Big Order_  
 
 -bsod  |  _Make your Windows PC crash._  
