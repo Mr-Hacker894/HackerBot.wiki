@@ -6,7 +6,9 @@
 
 -google | _Search Google_  
 
--botwmusic | _Get a track from BOTW from a randomizer (I have a fascination with BOTW Music)_ *Partially working will have a limited version with release on Monday 8/7/2017 
+-botwmusic | _Get a track from BOTW from a randomizer (I have a fascination with BOTW Music)_ *Partially working will have a limited version with release on Monday 8/7/2017  
+
+Please note that in 0.0.9 The prefix will/has change(d) to >
 
 In consideration:  
 -giphy  
