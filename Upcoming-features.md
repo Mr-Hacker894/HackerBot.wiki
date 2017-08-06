@@ -1,4 +1,3 @@
--8ball | _Having a randomizer predict your future_  *Working will be released Monday 8/7/2017
 
 -ban  | _Ban a user_ (This feature will take a while as I'm trying to find a way to detect whether the a user has the right permission)  
 
@@ -6,11 +5,21 @@
 
 -google | _Search Google_  
 
--botwmusic | _Get a track from BOTW from a randomizer (I have a fascination with BOTW Music)_ *Partially working will have a limited version with release on Monday 8/7/2017  
+-sourcecode (Working Will be released Saturday)  
+
+-DM Help messages (working will be released Saturday)  
+
+-swag (working will be released Saturday)  
+
+-shrug (Working will be release Saturday)  
+
+-noticeme(senpai) (Working will be released Saturday)  
+
+-notproductive (Working will be released Saturday)  
+
+All of the commands and features listed above are for the upcoming 0.1 update releasing Saturday. The 0.0.9 update will be releasing Monday (tomorrow as of this post).
 
 Please note that in 0.0.9 The prefix will/has change(d) to >
 
 In consideration:  
 -giphy  
--dogs
--cats
