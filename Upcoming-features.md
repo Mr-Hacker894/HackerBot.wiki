@@ -9,6 +9,8 @@
 
 -DM Help messages (working will be released Saturday)  
 
+-Auto responses  (working will be released Saturday)
+
 -swag (working will be released Saturday)  
 
 -shrug (Working will be release Saturday)  
