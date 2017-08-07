@@ -1,7 +1,7 @@
 
--ban  | _Ban a user_ (This feature will take a while as I'm trying to find a way to detect whether the a user has the right permission)  
+-ban  | _Ban a user_ (This feature is working and will release Saturday)  
 
--kick | _Kick a user_ (This feature will take a while as I'm trying to find a way to detect whether the a user has the right permission)  
+-kick | _Kick a user_ (This feature is working and will release Saturday)  
 
 -google | _Search Google_  
 
@@ -19,9 +19,12 @@
 
 -notproductive (Working will be released Saturday)  
 
-All of the commands and features listed above are for the upcoming 0.1 update releasing Saturday. The 0.0.9 update will be releasing Monday (tomorrow as of this post).
+All of the commands and features listed above are for the upcoming 0.1 update releasing Saturday.  
 
-Please note that in 0.0.9 The prefix will/has change(d) to >
+Release Dates are subject to change.  
+
+ 
+
 
 In consideration:  
 -giphy  
