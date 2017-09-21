@@ -1,6 +1,1 @@
-Welcome to the HackerBot wiki!  
-
-If you would like to experience beta versions of HackerBot you can visit the discord link below  
-[HackerWorld Discord Server](https://discord.gg/TuUEEjF)
-
-This page has moved to [HackerBot Website](https://mr-hacker894.github.io/HackerBot) 
+If you would like know how to use HackerBot visit [The New HackerBot Website](https://sites.google.com/view/hackerbot/home)
